@@ -1,0 +1,12 @@
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.crash
+*.log
+.terraform/
+.terraform.lock.hcl
+terraform.tfvars
+*.auto.tfvars
+# Prisma auth
+prisma/.prismacloud_auth.json
