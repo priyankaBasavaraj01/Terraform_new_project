@@ -1,11 +1,14 @@
 
 # Prisma Cloud Multicloud Onboarding with Terraform
 
+
+
 This sample repo shows how to onboard **AWS**, **Azure**, and **GCP** accounts/subscriptions/projects into **Prisma Cloud Enterprise** (CSPM) using the official Terraform provider `PaloAltoNetworks/prismacloud` and cloud-native IAM resources.
 
 > ⚠️ **Heads up**: Exact permissions, fields, and APIs can change. Always verify against the official provider docs before using in production.
 
 ## What this repo does
+
 
 - Creates/assumes the cloud-side identities required for Prisma Cloud to discover assets:
   - **AWS**: IAM role with an external ID and trust to Prisma.
